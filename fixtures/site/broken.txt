@@ -1,0 +1,8 @@
+# Acme Widgets
+
+## Docs
+
+- [Quick start]({{origin}}/docs/start.md)
+- [Gone]({{origin}}/docs/gone.md)
+- [Server error]({{origin}}/docs/error.md)
+- [Nobody home]({{closed}}/nothing.md)
