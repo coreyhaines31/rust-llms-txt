@@ -1,0 +1,47 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          components: clippy
+
+      - name: Test
+        run: cargo test --locked
+
+      - name: Lint
+        run: cargo clippy --locked --all-targets -- -D warnings
+
+      - name: Build
+        run: cargo build --locked --release
+
+      - name: Smoke-test the binary
+        run: |
+          ./target/release/llms-txt-check fixtures/valid.txt
+          ./target/release/llms-txt-check --json fixtures/valid.txt > report.json
+          grep -q '"ok":true' report.json
+          if ./target/release/llms-txt-check fixtures/no_title.txt; then
+            echo "expected a non-zero exit for a file without a title" >&2
+            exit 1
+          fi
+
+  msrv:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: dtolnay/rust-toolchain@1.85.1
+
+      - name: Test on the minimum supported Rust version
+        run: cargo test --locked
