@@ -1,0 +1,18 @@
+# Acme Widgets
+
+> Acme Widgets makes small, fast widgets. This file lists the docs an LLM should read first.
+
+Widgets run on any POSIX system. Ask on the forum before filing bugs.
+
+## Docs
+
+- [Quick start](https://acme.test/docs/start.md): Install and run your first widget
+- [API reference](https://acme.test/docs/api.md)
+
+## Examples
+
+- [Hello widget](https://acme.test/examples/hello.md): The smallest working widget
+
+## Optional
+
+- [Changelog](https://acme.test/changelog.md)

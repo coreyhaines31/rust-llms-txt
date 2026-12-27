@@ -1,0 +1,16 @@
+# Acme Widgets
+
+> Small, fast widgets.
+
+## Docs
+
+- [Quick start]({{origin}}/docs/start.md): Install and run your first widget
+- [API reference]({{origin}}/docs/api.md)
+- [Moved page]({{origin}}/old/start.md): Redirects to the quick start
+- [Relative guide](docs/guide.md)
+- [Full manual]({{origin}}/docs/manual.md): Larger than the link check reads
+- [Picky server]({{origin}}/docs/no-head.md): Refuses HEAD
+
+## Optional
+
+- [Quick start again]({{origin}}/docs/start.md)
