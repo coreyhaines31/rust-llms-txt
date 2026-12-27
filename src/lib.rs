@@ -1,6 +1,7 @@
 //! Checks a site's `llms.txt` (or a local file) for the usual shape: an H1 title, an
 //! optional `>` summary, and `##` sections of markdown links.
 
+pub mod cli;
 pub mod http;
 pub mod parse;
 pub mod source;
