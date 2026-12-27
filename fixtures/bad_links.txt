@@ -1,0 +1,13 @@
+# Acme Widgets
+
+> Widgets.
+
+## Docs
+
+- [Quick start](https://acme.test/docs/start.md)
+- https://acme.test/docs/api.md
+- The changelog lives somewhere
+- [No URL]()
+See https://acme.test/faq.md for more.
+
+## Empty
